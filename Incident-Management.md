@@ -9,7 +9,7 @@ On va aborder ce sujet en réalisant 10 tâches de niveau progressif (facile, mo
 4. Les politiques de l'interface (UI POLICIES) et les règles - Essayer de change d'état sans saisir de notes de résolution déclenche une alerte rouge (champ obligatoire)
 5. Ajouter des Managers et créer des groupes - User Administration-> Users
 
-*Mes observations*
+*Mes observations* \
 Compétences clés : Maîtrise de la catégorisation, de la documentation, du cycle de vie des incidents dans le cadre d'ITIL, ainsi que du Form Builder.
 
 Objectif principal : Rétablir le service le plus rapidement possible et minimiser l'impact sur l'utilisateur en déterminant la priorité via la matrice de priorité (La priorité = l'impact × l'urgence).
