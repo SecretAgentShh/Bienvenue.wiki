@@ -6,8 +6,8 @@ On va aborder ce sujet en réalisant 10 tâches de niveau progressif (facile, mo
 1. La création d'un incident - remplir les champs, utilise un template pour décrire le problème et assign-le.
 2. Le cycle de vie d'un incident - De l'ouverture à la fermeture d'un incident avec une résolution. Travailler sur la solution est hors du cadre de la gestion des incidents.
 3. Pourquoi Form Builder devient supérieur - l'ajout un champ nous a mené à cette découverte. au revoir Form Design et Layout. Bonjour Form Builder.
-4.
-5.
+4. Les politiques et les règles - Essayer de change d'état sans notes de résolution déclenche une alerte rouge.
+5. Ajouter les Managers et créer des groupes - User Administration-> Users
 6.
 7.
 8.
