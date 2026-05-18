@@ -8,8 +8,7 @@ On va aborder ce sujet en réalisant 10 tâches de niveau progressif (facile, mo
 3. Pourquoi Form Builder devient supérieur - l'ajout un champ nous a mené à cette découverte. au revoir Form Design et Layout. Bonjour Form Builder.
 4. Les politiques et les règles - Essayer de change d'état sans notes de résolution déclenche une alerte rouge.
 5. Ajouter les Managers et créer des groupes - User Administration-> Users
-6.
-7.
-8.
-9.
-10.
+
+* categorization, documentation, and lifecycle des incidents dans le cadre de la gestion des incidents et connaissance du Form Builder.
+* rétablissement du service plus vite que possible et minimiser l'impact sur l'utilisateur en déterminant la priorité avec Priority Matrix = L'impact x L'urgence.
+* focaliser sur un contournement et pas sur la résolution de problème dans cette pratique.
