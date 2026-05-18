@@ -1,5 +1,5 @@
-## LA GESTION DES INCIDENTS
+## ITIL 
 
-L'IMPACT + L'URGENCE = DÉTERMINER LA PRIORITÉ
+[La gestion des incidents](url)
 
 
