@@ -7,7 +7,7 @@ On va aborder ce sujet en réalisant 10 tâches de niveau progressif (facile, mo
 2. Le cycle de vie d'un incident - De l'ouverture à la clôture d'un incident après sa résolution. Trouver la cause racine (solution) est hors du cadre de la gestion des incidents.
 3. Pourquoi Form Builder devient supérieur - l'ajout d'un champ nous a mené à cette découverte. Au revoir Form Design et Layout. Bonjour Form Builder.
 4. Les politiques de l'interface (UI POLICIES) et les règles - Essayer de changer d'état sans saisir de notes de résolution déclenche une alerte rouge (champ obligatoire)
-5. Ajouter des Managers et créer des groupes - User Administration-> Users
+5. Ajouter des Managers et créer des groupes et d'autres manipulations - User Administration-> Users
 
 *Mes observations* \
 Compétences clés : Maîtrise de la catégorisation, de la documentation, du cycle de vie des incidents dans le cadre d'ITIL, ainsi que du Form Builder.
