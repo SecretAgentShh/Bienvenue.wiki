@@ -17,3 +17,4 @@ Objectif principal : Rétablir le service le plus rapidement possible et minimis
 Approche : Se focaliser sur un contournement (workaround) et non sur la résolution définitive du problème dans cette pratique.
 
 ### MOYEN DAY 2 
+Automated Deduplication and Parent-Child Incident Engine.
